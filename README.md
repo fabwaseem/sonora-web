@@ -22,7 +22,7 @@ Sonora is a Windows desktop app for:
 - Multi-engine voice library
 - Automatic signed updates via [sonora-releases](https://github.com/fabwaseem/sonora-releases)
 
-This repo is the public landing page only. The desktop app lives in the Sonora app repository; binaries ship from `fabwaseem/sonora-releases`.
+This repo is the landing page only. The desktop app lives in [fabwaseem/sonora](https://github.com/fabwaseem/sonora); binaries ship from `fabwaseem/sonora-releases`.
 
 ## Design system
 
@@ -92,5 +92,11 @@ public/images/          # logo.svg, preview.jpg
 
 ## Related repos
 
-- Desktop app: local Sonora project  
+- Desktop app: [fabwaseem/sonora](https://github.com/fabwaseem/sonora)
 - Releases / installers: [fabwaseem/sonora-releases](https://github.com/fabwaseem/sonora-releases)
+
+## License
+
+[MIT](LICENSE)
+
+Built by [Waseem Anjum](https://fabwaseem.com)
